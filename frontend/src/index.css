@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+/* Global design variables */
+
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+
+  color: #172033;
+  background-color: #f8fafc;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color-scheme: light;
+
+  /* Color palette */
+
+  --color-primary: #4f46e5;
+  --color-primary-light: #eef2ff;
+
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+
+  --color-text: #172033;
+  --color-muted: #64748b;
+
+  --color-border: #e2e8f0;
+}
+
+/* Box sizing */
+
+* {
+  box-sizing: border-box;
+}
+
+/* Remove default browser spacing */
+
+html,
+body,
+#root {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+/* Main application */
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-background);
+}
+
+/* Consistent form typography */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Button cursor */
+
+button {
+  cursor: pointer;
+}
+
+/* Images */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Links */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

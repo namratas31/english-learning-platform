@@ -1,0 +1,24 @@
+/* Main application container */
+
+main {
+  width: min(100% - 40px, 1100px);
+  margin: 0 auto;
+  padding: 64px 0;
+}
+
+/* Main heading */
+
+main h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* Description */
+
+main p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-muted);
+  max-width: 600px;
+}
