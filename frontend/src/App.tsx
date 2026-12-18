@@ -1,6 +1,7 @@
 import './App.css'
 import Sidebar from './components/Sidebar'
 import Navbar from './components/Navbar'
+import Dashboard from './pages/Dashboard'
 
 function App() {
   return (
@@ -12,19 +13,10 @@ function App() {
       {/* Main application area */}
       <div className="flex-1 min-w-0">
 
-        {/* Top navigation */}
         <Navbar />
 
-        {/* Dashboard content */}
-        <div className="p-8">
-          <h2 className="text-2xl font-bold text-slate-800">
-            Welcome back, Namrata!
-          </h2>
-
-          <p className="mt-2 text-slate-500">
-            Let's continue improving your English today.
-          </p>
-        </div>
+        {/* Dashboard page */}
+        <Dashboard />
 
       </div>
     </div>
