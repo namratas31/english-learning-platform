@@ -1,13 +1,22 @@
 import './App.css'
+
+import { Routes, Route, Navigate } from 'react-router-dom'
+
 import Sidebar from './components/Sidebar'
 import Navbar from './components/Navbar'
+import Practice from './pages/Practice'
 import Dashboard from './pages/Dashboard'
+import Vocabulary from './pages/Vocabulary'
+import Grammar from './pages/Grammar'
+import Speaking from './pages/Speaking'
+import Interviews from './pages/Interviews'
+import Progress from './pages/Progress'
 
 function App() {
   return (
     <div className="flex min-h-screen bg-slate-50">
 
-      {/* Left navigation */}
+      {/* Sidebar */}
       <Sidebar />
 
       {/* Main application area */}
@@ -15,8 +24,48 @@ function App() {
 
         <Navbar />
 
-        {/* Dashboard page */}
-        <Dashboard />
+        {/* Application routes */}
+        <Routes>
+          <Route
+            path="/"
+            element={<Navigate to="/dashboard" replace />}
+          />
+
+          <Route
+            path="/dashboard"
+            element={<Dashboard />}
+          />
+
+          <Route
+            path="/vocabulary"
+            element={<Vocabulary />}
+          />
+
+          <Route
+            path="/practice"
+            element={<Practice />}
+          />
+
+          <Route
+            path="/grammar"
+            element={<Grammar />}
+          />
+
+          <Route
+            path="/speaking"
+            element={<Speaking />}
+          />
+
+          <Route
+            path="/interviews"
+            element={<Interviews />}
+          />
+
+          <Route
+            path="/progress"
+            element={<Progress />}
+          />
+        </Routes>
 
       </div>
     </div>
